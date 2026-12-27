@@ -81,6 +81,10 @@ erDiagram
         integer uniqueAccessCount
         integer totalAccessCount
         boolean openAccess "NOT NULL"
+        text counterRelease
+        text accessType
+        text accessMethod
+        text dataType
     }
     package_entries {
         uuid kbPackageId
